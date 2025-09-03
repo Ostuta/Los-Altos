@@ -1,0 +1,57 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "layers": {
+      "Closed_paths_41870d66_9d87_4f44_a64a_f91d7983465d": {
+        "enabled": true,
+        "groups": []
+      },
+      "Mapa_Digital_de_Mexico_V6_0_25f6fdc8_0c7d_457c_8028_1aab15f9a53b": {
+        "enabled": true,
+        "groups": []
+      },
+      "Vertices_de_los_Altos_b8edfe70_0e28_4d7b_9278_8b81c8b9f983": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:038da21e": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 2,
+      "layerId": "Closed_paths_41870d66_9d87_4f44_a64a_f91d7983465d",
+      "name": "Closed paths",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "Vertices_de_los_Altos_b8edfe70_0e28_4d7b_9278_8b81c8b9f983",
+      "name": "Vertices de los Altos",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Mapa_Digital_de_Mexico_V6_0_25f6fdc8_0c7d_457c_8028_1aab15f9a53b",
+      "name": "mdmData — Mapa Digital de Mexico V6.0",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:038da21e",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "Version": 20800
+}

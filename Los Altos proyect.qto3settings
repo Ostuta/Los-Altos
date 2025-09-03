@@ -1,0 +1,57 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "layers": {
+      "Clean_Los_Altos_89c85792_d37e_46be_b594_ac774ae3b7a6": {
+        "enabled": true,
+        "groups": []
+      },
+      "Mapa_Digital_de_Mexico_V6_0_25f6fdc8_0c7d_457c_8028_1aab15f9a53b": {
+        "enabled": true,
+        "groups": []
+      },
+      "Paths_b7d20e7f_5204_426f_be6e_fefde39049ea": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:038da21e": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 2,
+      "layerId": "Paths_b7d20e7f_5204_426f_be6e_fefde39049ea",
+      "name": "Paths",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "Clean_Los_Altos_89c85792_d37e_46be_b594_ac774ae3b7a6",
+      "name": "Clean Los Altos",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Mapa_Digital_de_Mexico_V6_0_25f6fdc8_0c7d_457c_8028_1aab15f9a53b",
+      "name": "mdmData — Mapa Digital de Mexico V6.0",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:038da21e",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "Version": 20800
+}
